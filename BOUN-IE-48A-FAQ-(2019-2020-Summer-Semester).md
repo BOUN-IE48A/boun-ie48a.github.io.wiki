@@ -33,3 +33,7 @@ It would be an advantage but no strict requirement.
 ### Is it possible to do assignments and projects in Python?
 
 Not sure. I plan to allow Python equivalents but it will be strictly optional and ill advised.
+
+### How are we going to reach the material?
+
+Course webpage will be available from [this link](https://boun-ie48a.github.io/) and we will have limited use for Moodle.
